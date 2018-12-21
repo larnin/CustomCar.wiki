@@ -3,14 +3,14 @@ At the end, you will have a simple working car, that can be splited with animate
 
 # Setting up the new car
 
-For each car i make, i create a new directory on /Assets/ and import and create everything that the car need on this directory. It's easier to know witch asset i need to export to a bundle.
-
+For each car i make, i create a new directory on /Assets/ and import and create everything that the car need on this directory. It's easier to know witch asset i need to export to a bundle.  
+  
 First of all, import all the car mesh you needs to unity.  
 If unity don't have any problem to read it, it must works well on Distance (i usualy use .obj or .fbx).  
-
+  
 Clone the Base scene (on your new car directory) in order to have a clean scene to start to works.  
-If the scene look realy dark with weird colors, the light bake is not enabled, open the Lighting window, and check the auto build checkbox at the bottom of the Scene tab. 
-
+If the scene look realy dark with weird colors, the light bake is not enabled, open the Lighting window, and check the auto build checkbox at the bottom of the Scene tab.  
+  
 In the hierarchy of the scene, you must have theses GameObject.   
 ![Scene herarchy](http://image.noelshack.com/fichiers/2018/51/5/1545430076-scene.png)  
 Just don't remove them, they are usefull for you to works.  
@@ -23,10 +23,10 @@ Never move this Gameobject, it must stay at the same place, or your car will be 
 
 # Add the central mesh 
 
-The central part of the car must be on a skinned mesh renderer.
-If your mesh is not skinned, don't worry, the plugin can automaticaly add a fake skin for you.
+The central part of the car must be on a skinned mesh renderer.  
+If your mesh is not skinned, don't worry, the plugin can automaticaly add a fake skin for you.  
 
-If your mesh is skinned, just add it as a child of your root game object.
+If your mesh is skinned, just add it as a child of your root game object.  
 You must have 2 new Gameobject, one for the skinned mesh renderer, and an other for the armature/skin, with more child objects (for bones).   
 ![Skinned mesh](http://image.noelshack.com/fichiers/2018/51/5/1545431185-skinnedmesh.png)  
 The skinned mesh must reference the Root Bone of the armature.  
@@ -36,22 +36,31 @@ If your mesh is not skinned, add a new Gameobject (i name it Body), and add a ne
 On the inspector of the Skinned Mesh Renderer, put the mesh of the central part of your car.  
 For the Root Bone, use his own GameObject (Body). With that, if you can move the render of this part by simply changing his transform.  
 On this step, the Delorean look like that, it only don't have any doors nor wheels.  
-![Delorean Body](http://image.noelshack.com/fichiers/2018/51/5/1545431775-delorean-body.png)
+![Delorean Body](http://image.noelshack.com/fichiers/2018/51/5/1545431775-delorean-body.png)  
 
-## Car creation
-- Base gameobject at (0,0,0) without orientation nor scale (we will name it **Car**).  
-  - If the model is a skinned mesh (mesh with armature)  
-Add it to that base gameobject, in order to have the skinned mesh component in the child of **Car**  
-  - If the model is a simple mesh, add a child gameobject (named **Body**) on the base gameobject and add a skinned mesh component on it.  
-Put the mesh on this component, and the **Body** as the rootbone (yes itself)  
-- Add 4 gameobject as child of **Car** for the 4 Wheels, you must name them and place them like showed on the base scene. (no scale and rotation)
-- If you have a mesh for the Wheels, add it as child, with the name Tire
-- The tire can be moved and rescale
+You are free to add some others part on your car (as child of the root Gameobject or the Body), but you need to only have one skinned mesh renderer, but you can add as many mesh renderer you wants. (Like the doors on the delorean).  
+For the wheels, just move to the next part.
 
-## Export
-- Create a prefab of the car (or save it if you already made one)
-- Put an asset bundle name on the prefab and all the assets you used to create it
-- **Don't add a scene on a bundle**
-- Use the option Assets/Build AssetBundle
-- Bundles are exported at Assets/AssetBundle
-- Clone the file with the same name than your asset bundle on the plugin directory /CustomCars/Assets/
+# Wheels
+
+If your car mesh have attached wheels, you still need to create Wheels Gameobject and place them correctly.  
+The renderer of the wheels is optional.  
+For the wheels, you need to create 4 Gameobject, as child of your root car object.  
+You must name them and place them exactly like shown on the Base Scene Object. (space word order and case is optional)
+- Front Left Wheel: at position x=-0.8 y=0.32 z=1.35
+- Front Right Wheel: at position x=0.8 y=0.32 z=1.35
+- Back Left Wheel: at position x=-0.8 y=0.32 z=-1.4
+- Back Right Wheel: at position x=0.8 y=0.32 z=-1.4
+Theses gameobject must have a scale of 1 and don't have rotation.  
+
+The wheel can have a multipart renderer. One that rotate, the tire, and others that are static, but move with the suspensions.  
+For the tire, you must add a child Gameobject on the wheel, and name it Tire.  
+On this tire object, add your tire mesh (the mesh filter and renderer must be on the tire Gameobject, not as a child).
+If you want to add an other object on the wheel, just add it as child of the wheel (and don't name it Tire, to not create conflict).  
+You can move, rotate and scale the tire (and others static objects) to be placed like you wants. But don't move the Wheel object.  
+
+The wheel hierarchy must look like that.  
+![Tire](http://image.noelshack.com/fichiers/2018/51/6/1545433436-tire.png)
+
+At this point, you must have a complet car, with central part that is supported by a Skinned mesh, and 4 wheels, and some optionnal Gameobject with a Mesh renderer.  
+![Full car](http://image.noelshack.com/fichiers/2018/51/6/1545433660-full-car.png)
