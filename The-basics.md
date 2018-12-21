@@ -1,5 +1,6 @@
 On this page, i will show you how to create the base of the car.  
 At the end, you will have a simple working car, that can be splited with animated wheels.  
+Don't forget to save your work regularly.  
 
 # Setting up the new car
 
