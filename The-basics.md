@@ -42,6 +42,13 @@ On this step, the Delorean look like that, it only don't have any doors nor whee
 You are free to add some others part on your car (as child of the root Gameobject or the Body), but you need to only have one skinned mesh renderer, but you can add as many mesh renderer you wants. (Like the doors on the delorean).  
 For the wheels, just move to the next part.
 
+# Materials
+
+The materials on the (skinned) meshs renderers are replaced by customs and specifics materials on Distance that support spliting, appear effect and reflexions.  
+Use a standard material on your car, and only set the albedo (diffuse), emissive and normal map texture. All the others properties are not exported to the new material.  
+If your texture or UV are reversed, don't use the Tiling and Offset property, open the textures on a drawing tool (like Gimp) and flip it manualy.  
+If you want to have more customization on the materials, follow the advanced page.  
+
 # Wheels
 
 If your car mesh have attached wheels, you still need to create Wheels Gameobject and place them correctly.  
