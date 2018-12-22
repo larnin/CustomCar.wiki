@@ -47,7 +47,7 @@ For the wheels, just move to the next part.
 The materials on the (skinned) meshs renderers are replaced by customs and specifics materials on Distance that support spliting, appear effect and reflexions.  
 Use a standard material on your car, and only set the albedo (diffuse), emissive and normal map texture. All the others properties are not exported to the new material.  
 If your texture or UV are reversed, don't use the Tiling and Offset property, open the textures on a drawing tool (like Gimp) and flip it manualy.  
-If you want to have more customization on the materials, follow the advanced page.  
+If you want to have more customization on the materials, follow the advanced materials page.  
 
 # Wheels
 
