@@ -1,10 +1,10 @@
 All the steps on this page are optionnal and independent.  
   
-- [Jets and trails](https://github.com/larnin/CustomCar/wiki/_new#jets-boost-and-trails)
-- [Materials](https://github.com/larnin/CustomCar/wiki/_new#materials)
-- [Animations](https://github.com/larnin/CustomCar/wiki/_new#animations)
-- [Default colors](https://github.com/larnin/CustomCar/wiki/_new#default-colors)
-- [Color changer](https://github.com/larnin/CustomCar/wiki/_new#color-changer)
+- [Jets and trails](https://github.com/larnin/CustomCar/wiki/Advanced-features#jets-boost-and-trails)
+- [Materials](https://github.com/larnin/CustomCar/wiki/Advanced-features#materials)
+- [Animations](https://github.com/larnin/CustomCar/wiki/Advanced-features#animations)
+- [Default colors](https://github.com/larnin/CustomCar/wiki/Advanced-features#default-colors)
+- [Color changer](https://github.com/larnin/CustomCar/wiki/Advanced-features#color-changer)
   
 On this page, some Gameobject needs more custom property, theses properties all follows the same format.  
 - A property is defined on the name of a child Gameobject. Only the name of the property gameobject is important, don't put anything else as component or child of this property gameobject
