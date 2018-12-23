@@ -47,6 +47,38 @@ They don't need anything more, and are not sensible to the Gameobject rotation.
 
 # Materials
 
+On each renderer, you can customize the materials that are used in Distance, and import custom uniform values.
+
+## Material type
+
+To set the material type, you can add a property as child of all renderer.
+`#mat;[matindex];[matname]`
+- [matindex]: The index of the material on this renderer. The first material have an index of 0.
+- [matname]: The name of the new material in distance  
+carpaint, carwindow, wheel, carpaintbump, interceptor, transparentglow, donotreplace
+
+Each material have different effect in game.
+- carpaint: Only support Diffuse texture, have car dent, spliting and appear effect.
+- carwindow: Only support Emissive and Normal map texture, have car dent, spliting and appear effect.
+- wheel: Support Diffuse, Emissive and Normal map texture, have spliting and appear effect.
+- carpaintbump: Support Diffuse and Normal map, have car dent, spliting and appear effect.
+- interceptor: Special material that is used on the interceptor, support Diffuse, Emissive and Normal map, have car dent, spliting and appear effect. (I never played that car, i'm not sure if this material have theses effect, but must have it).
+- transparentglow: Transparent material (used on the skeleton car), support Normal map and Emissive texture, have spliting and appear effect.
+- donotreplace: Use the material you have set, it doesn't support split, dent or appear effect.
+
+## Material uniforms
+
+If you know what you are doing, you can export custom uniform from your material, to the distance material, that you have set with the previous property.  
+For each uniform, you must add one property on your Gameobject.
+`#export;[matindex];[type];[fromName/ID];[toName/ID]`
+- [matindex]: The index of the material on this renderer. The first material have an index of 0.
+- [type]: The type of the uniform that you want to export  
+Color, ColorArray, Float, FloatArray, Int, Matrix, MatrixArray, Texture, Vector, VectorArray
+- [fromName/ID]: The name or ID of the uniform you want to export.
+- [toName/ID]: The name or ID of the uniform on the distance material where you want to set it.
+  
+I will not help you to find what uniform does what on Distance materials, use this uniform exporter only if you know what you do.
+
 # Animations
 
 # Default colors
