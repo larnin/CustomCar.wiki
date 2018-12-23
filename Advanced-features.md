@@ -83,14 +83,46 @@ I will not help you to find what uniform does what on Distance materials, use th
 # Animations
 
 Distance have some animations on the car for wings, boost and rotation.
-All the animations are optionnal, if your car don't have one animation (for exemple boost), just don't add it.
-There are 6 different animations, and you must name it exactly like that (case sensitif):
+All the animations are optional, if your car don't have one animation (for exemple boost), just don't add it.
+There are 6 different animations clip, and you must name it exactly like that (case sensitif):
 - BaseAnimation: This animation does nothing, i don't realy know when it is played, but i think it must be here, just add an empty animation, and it will do the works.
 - BoostOpen: Played when the player start boosting, and hold the last frame, until the player stop, and play it backward.
 - JetsOpen: Same behaviour than BoostOpen when the player use the rotation jets and grip.
 - WingsOpen: Same behaviour than BoostOpen and JetsOpen, played when the player open the wings.
 - Assemble: I don't realy know when this one is played, maybe at the start of the campaign, or something like that.
 - Overheat: Played in loop when the car overheat.
+
+To add animations on the car you need to add an animation component (not an animator, an animation) somewhere in the hierarchie of the car, and having all the animated objects as child (or itself).  
+The wheels can't be animated, the car take the controles of it.  
+On the animation component, add all your animations clip on the Animations list.  
+![Animations](http://image.noelshack.com/fichiers/2018/51/7/1545599140-animations.png)  
+
+## Create an animation clip
+
+Animations can be imported, or created in Unity.  
+To create an animation clip, right clic on the project window -> Create -> Animation.  
+The clip must be marked as Legacy, if they are not, they will simply not works.  
+To do that, select you animation, and put the inspector to debug mode.  
+![Legacy animation](http://image.noelshack.com/fichiers/2018/51/7/1545599427-legacy-animation.png)  
+When you have passed all your animation to Legacy, put the inspector back to normal mode, it's easier to use it.  
+I have never used imported animation, but i think you must mark them too as legacy.  
+  
+Add the animations clip on the animation component, and create your animations with the animation window.  
+You must select the Gamecomponent on the scene hierarchy that support the animation component in order to be allowed to change the animation.  
+![Animation](http://image.noelshack.com/fichiers/2018/51/7/1545599735-animation.png)  
+  
+## Configurate animations
+
+After you have created and set them on the animation component, you must configurate there blend mode with property object.  
+Animations can have 2 blend mode:  
+- blend: Positions are interpolated between 2 keyframe, animations are created this way on unity.  
+- additive: The offset between 2 keyframe is added. Some animations can be imported on this mode. It's the default blend mode in distance.  
+  
+You have multiple ways to configurate blendmode with properties:  
+`#blend`: All the animations are set to blend mode.  
+`#additive`: All the animations are set to additive mode.  
+`#[animationName];blend`: Set this animation to blend mode.
+`#[animationName];additive`: Set this animation to additive mode.
 
 # Default colors
 
