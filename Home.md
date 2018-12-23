@@ -1,6 +1,21 @@
-[Todo] Introduction on car modding in distance.
+# Custom Car
 
-3 parts :
-- Prerequistes : Tools instalation and scene creation
-- The basics : Creating a basic car and exporting it to the game
-- Advanced features : Add animations, Jets and custom materials
+Custom Car is a Distance plugin, that allows the player to create, import and use a custom car in the game.
+This plugin is made on the unoficial modding api [Spectrum](https://github.com/Ciastex/Spectrum)
+
+Summary:
+- [Prerequistes](https://github.com/larnin/CustomCar/wiki/Prerequisites)
+    - [Unity](https://github.com/larnin/CustomCar/wiki/Prerequisites#unity)
+    - [Distance](https://github.com/larnin/CustomCar/wiki/Prerequisites#custom-cars)
+- [The basics](https://github.com/larnin/CustomCar/wiki/The-basics)
+    - [Setting up the car](https://github.com/larnin/CustomCar/wiki/The-basics#setting-up-the-new-car)
+    - [The central mesh](https://github.com/larnin/CustomCar/wiki/The-basics#add-the-central-mesh)
+    - [Materials](https://github.com/larnin/CustomCar/wiki/The-basics#materials)
+    - [Wheels](https://github.com/larnin/CustomCar/wiki/The-basics#wheels)
+- [Advanced Features](https://github.com/larnin/CustomCar/wiki/Advanced-features)
+    - [Jets and Trails](https://github.com/larnin/CustomCar/wiki/Advanced-features#jets-and-trails)
+    - [Materials](https://github.com/larnin/CustomCar/wiki/Advanced-features#materials)
+    - [Animations](https://github.com/larnin/CustomCar/wiki/Advanced-features#animations)
+    - [Default Colors](https://github.com/larnin/CustomCar/wiki/Advanced-features#default-colors)
+    - [Color Changer](https://github.com/larnin/CustomCar/wiki/Advanced-features#color-changer)
+- [Export AssetBundle](https://github.com/larnin/CustomCar/wiki/Exporting-AssetBundle)
