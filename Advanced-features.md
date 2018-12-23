@@ -52,7 +52,7 @@ On each renderer, you can customize the materials that are used in Distance, and
 
 ## Material type
 
-To set the material type, you can add a property as child of all renderer.
+To set the material type, you can add a property as child of all renderer.  
 `#mat;[matindex];[matname]`
 - [matindex]: The index of the material on this renderer. The first material have an index of 0.
 - [matname]: The name of the new material in Distance  
@@ -81,6 +81,16 @@ Color, ColorArray, Float, FloatArray, Int, Matrix, MatrixArray, Texture, Vector,
 I will not help you to find what uniform does what on Distance materials, use this uniform exporter only if you know what you do.
 
 # Animations
+
+Distance have some animations on the car for wings, boost and rotation.
+All the animations are optionnal, if your car don't have one animation (for exemple boost), just don't add it.
+There are 6 different animations, and you must name it exactly like that (case sensitif):
+- BaseAnimation: This animation does nothing, i don't realy know when it is played, but i think it must be here, just add an empty animation, and it will do the works.
+- BoostOpen: Played when the player start boosting, and hold the last frame, until the player stop, and play it backward.
+- JetsOpen: Same behaviour than BoostOpen when the player use the rotation jets and grip.
+- WingsOpen: Same behaviour than BoostOpen and JetsOpen, played when the player open the wings.
+- Assemble: I don't realy know when this one is played, maybe at the start of the campaign, or something like that.
+- Overheat: Played in loop when the car overheat.
 
 # Default colors
 
