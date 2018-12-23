@@ -121,9 +121,38 @@ Animations can have 2 blend mode:
 You have multiple ways to configurate blendmode with properties:  
 `#blend`: All the animations are set to blend mode.  
 `#additive`: All the animations are set to additive mode.  
-`#[animationName];blend`: Set this animation to blend mode.
+`#[animationName];blend`: Set this animation to blend mode.  
 `#[animationName];additive`: Set this animation to additive mode.
 
 # Default colors
 
+If you don't set the default colors of the car, they will be the same than the refractor (grey, white, blue).  
+  
+To set your default colors, you must create a new child Gameobject on the car root Gameobject, named DefaultColor.  
+As child of this Gameobject, you must have 4 property object, one for each color layer.  
+`#[colorType];[colorEx]`  
+- [colorType]: The type of the layer.  
+primary, secondary, glow or sparkle
+- [colorEx]: The hexadecimal code of the color.  
+Just search color picker on google, to find a color tool to create hexadecimal code.
+
 # Color changer
+
+You can link the materials of the renders of your car with the color system on the garage.  
+On each renderer, you can use this property to set some uniform of the materials to the color changer.  
+`#color;[matIndex];[colorType];[uniformName];[multiplier];[alpha]`  
+- [matIndex]: The index of the material on this renderer. The first material is at the index 0.
+- [colorType]: The type of the color layer, in the Distance garage  
+primary, secondary, glow or sparkle
+- [uniformName]: The name of the uniform on the material  
+color, color2, emitcolor, reflectcolor, speccolor
+- [multiplier]: How mush effect of the color type is aplyed on the uniform.
+- [alpha]: Boolean (true/false), that indicate if this color support alpha (if you don't know, just put true)
+  
+If you use a custom imported material, you must have some specific color uniform in order to have the color changer to works.  
+Each [uniformName] have a specific name on the material:  
+- color: _Color
+- color2: _Color2
+- emitcolor: _EmitColor
+- reflectcolor: _ReflectColor
+- speccolor: _SpecColor
