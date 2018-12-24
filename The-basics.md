@@ -79,3 +79,5 @@ If you want to have more customization on the materials, follow the [advanced ma
   
 At this point, you must have a complete car, with a central part that is supported by a Skinned mesh, 4 wheels, and some optionnal Gameobject with a Mesh renderer.  
 ![Full car](http://image.noelshack.com/fichiers/2018/51/6/1545433660-full-car.png)
+  
+If you want to add more customization and effect on your car (like animations or boost effect), follow the [Advanced features](https://github.com/larnin/CustomCar/wiki/Advanced-features) pages.
