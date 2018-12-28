@@ -13,7 +13,7 @@ Just select all the assets you want to export and use the AssetBundle buttons at
   
 To be correctly read by the game, an AssetBundle must contain **only one prefab** (the car).  
 If you want to create more than one car, just mark the part that is used for the other car as another bundle name.  
-If you have some parts (mesh, materials, etc.) that are used on more than one bundle, you must duplicate the asset, and fix the reference. The game doesn't support assets that are on different bundles.  
+If you have some parts (mesh, materials, etc.) that are used on more than one bundle, you must duplicate the asset, and fix the reference. Custom cars doesn't support assets that are on different bundles.  
   
 When you have marked all the assets, the bundles are ready to export.  
 Go to the top menu bar and click on `Assets/Build AssetBundles`.  
@@ -24,7 +24,7 @@ The built AssetBundle can be found in the `/Assets/AssetsBundle` folder.
 In this folder, you have 4 files for each bundle created, and 4 "AssetBundles" files.  
 Ignore the .meta files, those are specific to the unity project and are not useful for us.  
 The `AssetBundles.manifest` is a resume for all the exported bundles.  
-The `.manifest` file is a resume of what was exported in this bundle; you can open it with notepad or a text editor to see if you have exported everything you wanted. If the manifest shows a dependency on another bundle, your car will not work.  
+The `.manifest` file is a resume of what was exported in this bundle; you can open it with notepad or a text editor to see if you have exported everything you wanted. If the manifest shows a dependency on another bundle, your car will not work properly.  
 **The file without extension** is the exported bundle, it's what you need to clone to the game directory.  
 Clone this file to the `/Assets/` directory of the plugin.  
 **Note: The name of this file is used to name the car in-game, you can rename it (to add capitalization for example).**  
