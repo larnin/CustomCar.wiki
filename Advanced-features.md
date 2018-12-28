@@ -20,11 +20,11 @@ The jets are the flame effects that are activated when you use the boost, rotati
 There are 3 different types of jets:  
 - **BoostJet**: Only active when the boost key is pressed.
 - **RotationJet**: Active on grip and when a rotation direction is pressed.
-- **WingsJet**: Active when wings are opened and can be set as rotation jets too.
+- **WingsJet**: Active when wings are opened. Can be set as rotation jets too.
 
 To place a jet, it's really simple; just add an empty GameObject where you want to have your jet, and name it BoostJet, RotationJet or WingJet, depending on the type of jet you want to add.  
 **The name must contain this word**, you can add something else on it, like `Front rotationJet2`.  
-The jet direction follows **the green arrow of the Gizmo** when you are in either pivot or local mode.  
+The jet direction follows **the green arrow of the Gizmo** when you are in **pivot**, **local** mode (see on the top left of Unity).  
 The **global scale** of the GameObject affects the scale of the flame; if one of the parents have a scale of 2, then the flame is going to be bigger.  
 ![Jets](http://image.noelshack.com/fichiers/2018/51/7/1545574229-jet.png)  
 I usually add a small sphere on this GameObjet to know exactly where I placed it and then remove the sphere later.  
@@ -93,7 +93,7 @@ There are 6 different animation clips, and you must name it exactly like these (
 - **Overheat**: Played in a loop when the car overheats.
 
 To add animations on the car you need to add an **animation component** (not an animator, an animation) somewhere in the hierarchy of the car, and having all the GameObjects you want to animate as children (or itself).  
-**Note: The wheels can't be animated; the car takes control of it.**  
+**Note: The wheels can't be animated; the game takes control of it.**  
 On the animation component, add all your animations clip on the Animations list.  
 ![Animations](http://image.noelshack.com/fichiers/2018/51/7/1545599140-animations.png)  
 
@@ -105,7 +105,7 @@ The clip must be marked as **Legacy**; if they are not, they will simply not wor
 To do that, select your animation, and put the inspector to **Debug mode**.  
 ![Legacy animation](http://image.noelshack.com/fichiers/2018/51/7/1545599427-legacy-animation.png)  
 When you have set all your animations to Legacy, put the inspector back to **Normal** mode; it's easier to work with.  
-I have never used imported animations, but I think you must mark them as legacy as well.  
+**I have never used imported animations for Distance, but I think you must mark them as legacy as well.**  
   
 Add the animation clips on the animation component, and create your animations with the **Animation window**.  
 **Note: You must select the GameComponent on the scene hierarchy that supports the animation component in order to be allowed to change the animation.**  
@@ -119,7 +119,7 @@ Animations can have 2 blend modes:
 - **additive**: The offset between 2 keyframe is added. Some animations can be imported in this mode.  
 It's the default blend mode in Distance.  
   
-You have multiple ways to configure blendmode with properties:  
+You have multiple ways to configure blendmode with properties, as child of the GameObject that support the Animation component:  
 `#blend`: All the animations are set to blend mode.  
 `#additive`: All the animations are set to additive mode.  
 `#[animationName];blend`: Set this animation to blend mode.  
@@ -147,7 +147,7 @@ On each renderer, you can use this property to set some uniform of the materials
 primary, secondary, glow or sparkle
 - **[uniformName]**: The name of the uniform on the material  
 color, color2, emitcolor, reflectcolor, speccolor
-- **[multiplier]**: How much effect of the color type is applied on the uniform.
+- **[multiplier]**: How much effect of the color type is applied on the uniform (use 1 if you don't know what to do).
 - **[alpha]**: Boolean (true/false), Indicates if this color supports alpha (if you don't know, just use true)
   
 If you use a custom imported material, you must have some specific color uniform in order to have the color changer work.  
