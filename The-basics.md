@@ -16,7 +16,7 @@ Clone the **Base Scene** (to your new car directory) in order to have a clean sc
   
 In the hierarchy of the scene, you must have these GameObjects:   
 ![Scene herarchy](http://image.noelshack.com/fichiers/2018/51/5/1545430076-scene.png)  
-Don't remove them, since they are useful for your car to work.  
+You can disable them in order to see what you do, but don't remove them, they allows you to know the size of objets and provides light to the scene.
 
 **Create a new GameObject**, and give it the name of your car.  
 This is the root of your car, and everything that you add to the car needs to be a **child** of this GameObject.  
