@@ -1,12 +1,12 @@
 # Custom Car
 
-Custom Car is a Distance plugin, that allows the player to create, import and use a custom car in the game.  
-This plugin is made on the unoficial modding api [Spectrum](https://github.com/Ciastex/Spectrum)  
+Custom Car is a Distance plugin that allows the player to create, import, and use a custom car in the game.  
+This plugin is made on the unofficial modding api [Spectrum](https://github.com/Ciastex/Spectrum).  
   
-I will show you on theses pages, how to create and import your own car on Distance.
+I will show you on the following pages how to create your own car and import it into Distance.
 
-**To follow this tutorial, you must have a basic understanding on Unity and how to use his inspector.**  
-**No scripting competence requered.**  
+**To follow this tutorial, you must have a basic understanding of Unity and how to use the inspector.**  
+**No scripting competence required.**  
 
 ## Summary:
 - [Prerequistes](https://github.com/larnin/CustomCar/wiki/Prerequisites)
