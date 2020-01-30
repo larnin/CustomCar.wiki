@@ -20,7 +20,7 @@ The jets are the flame effects that are activated when you use the boost, rotati
 There are 3 different types of jets:  
 - **BoostJet**: Only active when the boost key is pressed.
 - **RotationJet**: Active on grip and when a rotation direction is pressed.
-- **WingsJet**: Active when wings are opened. Can be set as rotation jets too.
+- **WingJet**: Active when wings are opened. Can be set as rotation jets too.
 
 To place a jet, it's really simple; just add an empty GameObject where you want to have your jet, and name it BoostJet, RotationJet or WingJet, depending on the type of jet you want to add.  
 **The name must contain this word**, you can add something else on it, like `Front rotationJet2`.  
